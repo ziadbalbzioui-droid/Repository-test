@@ -1,3 +1,3 @@
 Ceci est le README de la
-version 0
+version 2
 de mon magnifique logiciel buriverseur
